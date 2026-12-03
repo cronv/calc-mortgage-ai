@@ -49,7 +49,6 @@ services:
       - ./backend:/var/www/html
       - ./frontend/dist/mortgage-widget/browser:/var/www/widget/
       - php_cache:/var/www/html/var
-      - scripts:/opt/scripts
     healthcheck:
       test: ["CMD", "php", "-v"]
       interval: 10s
@@ -130,4 +129,3 @@ volumes:
   db_data:
   php_cache:
   node_modules:
-  scripts:
