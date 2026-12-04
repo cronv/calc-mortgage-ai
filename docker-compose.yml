@@ -112,6 +112,7 @@ services:
       - ./frontend/dist/main-app/browser:/var/www/main:ro
       - ./frontend/dist/mortgage-widget/browser:/var/www/widget:ro
       - ${HOME}/Projects/rigaholiday.ndv.ru:/var/www/rigaholiday:ro
+      - ${HOME}/Projects/rigaholiday.kp:/var/www/rigaholiday.kp:ro
       - ${HOME}/Projects/zvezdnyi.ndv.ru:/var/www/zvezdnyi:ro
     extra_hosts:
       - "host.docker.internal:host-gateway"
